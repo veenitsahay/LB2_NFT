@@ -4,7 +4,7 @@ async function mintBlueBalloon() {
   console.log("Minting Blue Cosmos Balloon NFT...\n");
 
   // Contract address - update this after deployment
-  const CONTRACT_ADDRESS = "0x7354E192a6D8f98d2070c0e887a83483F181C317";
+  const CONTRACT_ADDRESS = "YOUR_CONTRACT_ADDRESS";
   
   const code = await hre.ethers.provider.getCode(CONTRACT_ADDRESS);
 
