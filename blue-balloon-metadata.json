@@ -1,0 +1,95 @@
+{
+  "name": "Blue Cosmos Balloon #1",
+  "description": "A stunning electric blue long neck balloon with a premium glossy finish. This rare NFT features natural light reflections and a distinctive elongated design. Part of the exclusive Long Neck Balloon collection, each piece captures the timeless joy and beauty of balloons in digital form.",
+  "image": "ipfs://bafkreibantefckhenkn53fdenh6cvw4h5rrgafhfgc37equzdwlzsazppe/LB2.webp",
+  "animation_url": "ipfs://bafkreifgwyzfw64veikousfyjum5mvby5xp2fgmiwjajxhjxi3u6ncrble/blue-balloon-nft-display.html",
+  "external_url": "https://yourbrand.com/balloons/blue-cosmos-1",
+  "background_color": "667eea",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Electric Blue"
+    },
+    {
+      "trait_type": "Primary Shade",
+      "value": "Azure"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Large"
+    },
+    {
+      "trait_type": "Neck Length",
+      "value": 90,
+      "display_type": "number",
+      "max_value": 150
+    },
+    {
+      "trait_type": "Neck Type",
+      "value": "Extra Long"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Glossy"
+    },
+    {
+      "trait_type": "Shine Level",
+      "value": "High"
+    },
+    {
+      "trait_type": "Transparency",
+      "value": "Translucent"
+    },
+    {
+      "trait_type": "Light Reflections",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Has Stripe",
+      "value": "No"
+    },
+    {
+      "trait_type": "Altitude",
+      "value": 750,
+      "display_type": "number",
+      "max_value": 10000
+    },
+    {
+      "trait_type": "Buoyancy",
+      "value": 95,
+      "display_type": "boost_percentage",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Durability",
+      "value": 88,
+      "display_type": "boost_percentage",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Floating Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Material",
+      "value": "Premium Latex"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Blue Series"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Genesis"
+    }
+  ],
+  "properties": {
+    "category": "Long Neck Balloons",
+    "creator": "Your Name/Brand",
+    "created_date": "2026-02-11"
+  }
+}
